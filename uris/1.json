@@ -1,0 +1,11 @@
+{
+    "name": "Shinobi NFT 1",
+    "description": "A top Uchiha ninja from konoha village",
+    "image": "ipfs://bafkreie5fgaqi2y74rhz5yzvj3k3bxknpbxk4fzqmrwnmkjr5uejizgehy",
+    "attributes": [
+        {
+            "trait_type": "sss",
+            "value": "1"
+        }
+    ]
+}
