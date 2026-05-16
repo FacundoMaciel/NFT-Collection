@@ -24,9 +24,10 @@ contract BANFTCollection is ERC721 {
     function mint() external {
         require(currentTokenId < totalSupply, "Total supply reached");
         _safeMint(msg.sender, currentTokenId);
+        uint256 id = currentTokenId;
         currentTokenId++;
 
-        emit MintNFT(msg.sender, currentTokenId--);
+        emit MintNFT(msg.sender, id);
     }
 
     function _baseURI() internal view virtual override returns (string memory) {
